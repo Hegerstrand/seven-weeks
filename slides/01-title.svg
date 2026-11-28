@@ -1,28 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" width="1920" height="1080">
-<title>High-Performance Team</title>
+<title>Seven Weeks</title>
 <style>
 .s{font-family:"EB Garamond",Garamond,Georgia,serif;fill:#000}
 .m{font-family:"IBM Plex Mono",Consolas,"Courier New",monospace;fill:#000}
 .i{font-style:italic}.b{font-weight:700}.k{stroke:#2A2620;stroke-width:3}
 </style>
-<defs>
-  <g id="wk" fill="#2A2620">
-    <circle cx="20" cy="20" r="11"/><circle cx="56" cy="20" r="11"/><circle cx="92" cy="20" r="11"/><circle cx="128" cy="20" r="11"/><circle cx="164" cy="20" r="11"/>
-  </g>
-</defs>
 <rect width="1920" height="1080" fill="#E8DCC4"/>
 <rect x="40" y="40" width="1840" height="1000" fill="none" class="k"/>
-<text class="m" x="960" y="200" font-size="30" letter-spacing="8" text-anchor="middle">A FIELD STUDY OF ONE TEAM</text>
-<text class="m b" x="960" y="390" font-size="124" text-anchor="middle">HIGH-PERFORMANCE</text>
-<text class="m b" x="960" y="520" font-size="124" text-anchor="middle">TEAM</text>
-<text class="s i" x="960" y="620" font-size="54" text-anchor="middle">Thirty-five working days. Six features. One team.</text>
+<rect x="56" y="56" width="1808" height="968" fill="none" stroke="#2A2620" stroke-width="1"/>
+
+<text class="m" x="960" y="160" font-size="30" letter-spacing="10" text-anchor="middle">A FIELD STUDY OF ONE TEAM</text>
+<text class="m b" x="960" y="372" font-size="200" text-anchor="middle">SEVEN WEEKS</text>
+<path d="M360 412H1560" class="k" fill="none" stroke-width="2"/>
+<text class="s i" x="960" y="486" font-size="50" text-anchor="middle">Thirty-five working days. Six features. One team.</text>
+
+<g class="k" stroke-width="2">
+  <rect x="229" y="556" width="190" height="300" rx="16" fill="#EFE4D3"/>
+  <rect x="441" y="556" width="190" height="300" rx="16" fill="#D3CEDF"/>
+  <rect x="653" y="556" width="190" height="300" rx="16" fill="#F3E3A3"/>
+  <rect x="865" y="556" width="190" height="300" rx="16" fill="#D3B1B1"/>
+  <rect x="1077" y="556" width="190" height="300" rx="16" fill="#D9D3C4"/>
+  <rect x="1289" y="556" width="190" height="300" rx="16" fill="#D9D3C4"/>
+  <rect x="1501" y="556" width="190" height="300" rx="16" fill="#D9D3C4"/>
+</g>
+<defs>
+  <g id="wk" fill="#2A2620"><circle cx="95" cy="40" r="14"/><circle cx="95" cy="90" r="14"/><circle cx="95" cy="140" r="14"/><circle cx="95" cy="190" r="14"/><circle cx="95" cy="240" r="14"/></g>
+</defs>
+<use xlink:href="#wk" x="229" y="556"/><use xlink:href="#wk" x="441" y="556"/><use xlink:href="#wk" x="653" y="556"/><use xlink:href="#wk" x="865" y="556"/>
+<use xlink:href="#wk" x="1077" y="556"/><use xlink:href="#wk" x="1289" y="556"/>
 <g>
-  <use xlink:href="#wk" x="256" y="720"/><use xlink:href="#wk" x="460" y="720"/><use xlink:href="#wk" x="664" y="720"/><use xlink:href="#wk" x="868" y="720"/>
-  <use xlink:href="#wk" x="1072" y="720"/><use xlink:href="#wk" x="1276" y="720"/><use xlink:href="#wk" x="1480" y="720"/>
+  <circle cx="1596" cy="596" r="14" fill="#2A2620"/><circle cx="1596" cy="646" r="14" fill="#2A2620"/><circle cx="1596" cy="696" r="14" fill="#2A2620"/><circle cx="1596" cy="746" r="14" fill="#2A2620"/>
+  <circle cx="1596" cy="796" r="19" fill="none" stroke="#2A2620" stroke-width="4"/><circle cx="1596" cy="796" r="8" fill="#2A2620"/>
 </g>
 <g class="m" font-size="24" text-anchor="middle">
-  <text x="348" y="800">WEEK 1</text><text x="552" y="800">WEEK 2</text><text x="756" y="800">WEEK 3</text><text x="960" y="800">WEEK 4</text>
-  <text x="1164" y="800">WEEK 5</text><text x="1368" y="800">WEEK 6</text><text x="1572" y="800">WEEK 7</text>
+  <text x="324" y="838">WEEK 1</text><text x="536" y="838">WEEK 2</text><text x="748" y="838">WEEK 3</text><text x="960" y="838">WEEK 4</text>
+  <text x="1172" y="838">WEEK 5</text><text x="1384" y="838">WEEK 6</text><text x="1596" y="838">WEEK 7</text>
 </g>
-<text class="s i" x="960" y="940" font-size="42" text-anchor="middle">You are the team. This screen is the researcher.</text>
+<g class="m" font-size="22" text-anchor="end">
+  <text x="205" y="603">MON</text><text x="205" y="653">TUE</text><text x="205" y="703">WED</text><text x="205" y="753">THU</text><text x="205" y="803">FRI</text>
+</g>
+<text class="m" x="1720" y="803" font-size="22">DAY 35</text>
+
+<text class="s i" x="960" y="940" font-size="44" text-anchor="middle">You are the team. This screen is the researcher.</text>
 </svg>

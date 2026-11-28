@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//High-Performance Team//Playtest invite//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hpt-playtest-20261203@seven-weeks
+DTSTAMP:20261126T080000Z
+DTSTART:20261203T160000
+DTEND:20261203T183000
+SUMMARY:High-Performance Team: board game evening
+LOCATION:[Room / address - edit me]
+DESCRIPTION:A cooperative board game about how teams work: seven weeks\, 
+ one project\, and the question of whether you can deliver it and 
+ still be a team at the end. It is a prototype\, so you are also 
+ helping us test it.\n\nNo preparation needed and no board-game 
+ experience needed. We teach the game as we play\, with a few short 
+ slides on the big screen.\n\nOne thing to think about beforehand: 
+ think of a team you were happy in. What did it do that other teams 
+ did not?\n\nPlan for about two hours.\n\nA three-minute pre-read is 
+ attached ("Before we play").
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

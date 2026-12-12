@@ -1,8 +1,10 @@
-# Rulebook - High-Performance Team (v0.42 draft)
+# Rulebook - High-Performance Team (v0.43 draft)
 
 Status: prototype draft, first full playthrough done (2026-09-25). Bump this version header
 whenever a playtest changes a rule, and log the change in
 [../playtests/README.md](../playtests/README.md).
+
+> **v0.43 (2026-12-12): Shared Practice from the Zone takes two flips, and Cross-Trained is a 2nd column.** Shared Practice +1 now comes for **every second tile that flips to its stacked face** (it was every flip), §8. **Cross-Trained** (Capability +1 for the team) now fires the first time a character has squares in a **2nd column** of their own SPECIMEN, not a 2nd or 3rd row, §8. On THE DEVELOPMENT the Cross-Trained strip is now first and in the Capability colour. **Not yet simulated:** `balance_sim.py` still pays Shared Practice on every flip and Cross-Trained on a new row.
 
 > **v0.42 (2026-11-25): Demo gives +1 Adaptability again (it was +2 since v0.39), and the cards say what Plan does.** The Demo card is reworded so the presenter, the Capital gate and the three rewards read in order. **The Plan card says it covers ONE feature,** and the Work card now shows the +1 extra Work a Planned feature earns. No other rule changes except that **Reflect no longer gives +1 Motivation to characters on 3 or less** (the Reflect card also loses its "Look back at last week." line). **Not yet simulated:** `balance_sim.py` still has Demo at +2.
 
@@ -1444,11 +1446,11 @@ reason the two are separate cards. Counters are never taken off, and tiles are n
 The Ledger reads the Zone in **two** ways, and only at the moment a tile goes down or flips:
 - **Capability +1** when a **whole row or a whole column of the Zone** now has a tile on every
   square (either face). Look only at the row and column of the square that just changed.
-- **Shared Practice +1** when a tile **flips to its stacked face**: two of you now cover the
-  same square.
+- **Shared Practice +1** for **every second tile that flips to its stacked face**: two flips make one step.
+  Count the flips as the game goes. A flip means two of you now cover the same square.
 
 And one read of a single sheet: **Cross-Trained** (**Capability +1** for the team, not Capital) the first time a character
-has squares in a **3rd row** of their own SPECIMEN.
+has squares in a **2nd column** of their own SPECIMEN.
 
 One step a week per track, as ever (§7). Nothing else on the Zone pays: no per-column card
 bonuses, no partial credit. Only Learn puts new tiles on the Zone, so a full Zone column needs characters who start in every row, since Learn never leaves your own row.

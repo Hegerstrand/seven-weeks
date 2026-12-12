@@ -192,7 +192,7 @@ week the Specimen panel on each person board starts being read.
 | `<g id>` | Contents | Background (hex) |
 |---|---|---|
 | header (ungrouped) | sheet title banner + rule | - |
-| `board-4b-front` | "HOW YOU COVER" panel (LEARN/TEACH rules + ZPD note) + "THE LEDGER READS THIS" panel (Capability full-line rule, Shared Practice stack rule, Cross-Trained 2nd-row rule, one-line citation) | Capability strip `#D3B1B1`; Shared Practice strip `#F7D7A1`; Cross-Trained strip `#D9D3C4` |
+| `board-4b-front` | "HOW YOU COVER" panel (LEARN/TEACH rules + ZPD note) + "THE LEDGER READS THIS" panel (Capability full-line rule, Shared Practice stack rule, Cross-Trained 2nd-column rule, one-line citation) | Cross-Trained (top) and Capability strips `#D3B1B1`; Shared Practice strip `#F7D7A1` |
 | `board-4b-back` | "THE PAYOFF/ TURN ME OVER START OF WEEK 3" + 3-line teaser paragraph | none, plain `.r` outline |
 | cut instructions (ungrouped) | dashed cut line + 3 lines of glue/assembly instructions | - |
 
@@ -207,11 +207,12 @@ week the Specimen panel on each person board starts being read.
 | "TEACH" / rule text | `.m` mono / `.s` serif | 3.4 | `#000000` | - |
 | ZPD footnote (Vygotsky) | `.s.q` italic serif | 2.5 | `#000000` | - |
 | "THE LEDGER READS THIS" | `.m` mono | 4.6 | `#000000` | - |
-| "CAPABILITY · A FULL LINE" | `.m` mono | 3.4 | `#000000` | strip `#D3B1B1` |
-| "every square of a row or column of THE ZONE tiled → +1 Capability" | `.s` serif | 3.2 | `#000000` | - |
-| "SHARED PRACTICE · A STACK" / "a tile flips to stacked: two of you cover it → +1 Shared Practice" | `.m` mono / `.s` serif | 3.4 / 3.2 | `#000000` | strip `#F7D7A1` |
-| "CROSS-TRAINED · A 2ND ROW" | `.m` mono | 3.4 | `#000000` | strip `#D9D3C4` |
-| "your SPECIMEN covers a 2nd row → +1 Capability, the first time" | `.s` serif | 3.2 | `#000000` | - |
+| "CAPABILITY +1 · CROSS-TRAINED" (top row; rows 1 and 2 share one `#D3B1B1` panel, 112 x 18.5, split by a .25 hairline at y 92.75) | `.m` mono | 3.4 | `#000000` | panel `#D3B1B1` |
+| "your SPECIMEN covers a 2nd column, the first time" | `.s` serif | 3.2 | `#000000` | - |
+| "CAPABILITY +1 · A FULL LINE" | `.m` mono | 3.4 | `#000000` | panel `#D3B1B1` |
+| "every square of a row or column of THE ZONE tiled" | `.s` serif | 3.2 | `#000000` | - |
+| "SHARED PRACTICE +1 · TWO FLIPS" / "every 2nd tile that flips to stacked" | `.m` mono / `.s` serif | 3.4 / 3.2 | `#000000` | strip `#F7D7A1` |
+| tile icons, 4 mm (6 mm glyph at scale .6667), one set per row, text starts at x 48 | one-person tile `#D3B1B1` (two in row 1, five in a line in row 2); stacked tile `#F7D7A1` (two in row 3) | - | - | - |
 | "BOTH" + "mark your SPECIMEN, then put down or flip a tile on THE ZONE." | `.m` mono / `.s` serif | 3.2 / 3.4 | `#000000` | - |
 | 3-line citation block (Bourdieu/Vygotsky/Marx) | `.m.q` mono | 2.5 | `#000000` | - |
 | "BACK · UNTIL WEEK 3" | `.m` mono | 3.2 | `#000000` | - |
@@ -644,7 +645,7 @@ One tile per square, 25 in all, so a square can never run out. Two faces, told a
 | Stacked | two or more characters cover it | two overlapping dots | `#F7D7A1` (Shared Practice) |
 
 Face colours are the Ledger colours (board 3) of the track each face feeds: tiles filling a row or
-column pay Capability, a flip to stacked pays Shared Practice.
+column pay Capability, every second flip to stacked pays Shared Practice.
 
 Put down one-person face up; flip to stacked when a second character covers the square; never
 flipped back. **If printed in 3D:** 18.5mm square (1.5mm clear in each 20mm Zone square), 2mm
@@ -659,7 +660,7 @@ the sheet in half at the dashed line (x 148.5), glue one block to each side of o
 sheet so the two blocks sit exactly over each other, then cut along the tick marks outside each
 block: one cut per shared border. Each tile has a 1mm-inset outline so a slightly off cut does
 not read as a missing edge. The sheet footer repeats the rule: green = a full row or column
-(either face) pays +1 Capability, amber = the flip to stacked pays +1 Shared Practice, checked
+(either face) pays +1 Capability, amber = every second flip to stacked pays +1 Shared Practice, checked
 only when a tile goes down or flips.
 
 ### Layout diagram

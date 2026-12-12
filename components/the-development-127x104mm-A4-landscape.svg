@@ -40,15 +40,22 @@ one sheet.</desc>
 <!-- ═══ WHAT THE LEDGER READS HERE ═══ -->
 <rect x="10" y="73" width="127" height="47" rx="2" class="r"/>
 <text x="20" y="80.5" class="m" font-size="4.6" letter-spacing="1.2">THE LEDGER READS THIS</text>
-<rect x="20" y="83.5" width="112" height="8.5" rx="1.5" fill="#D3B1B1"/>
-<text x="23" y="87.3" class="m" font-size="3.4" letter-spacing=".3">CAPABILITY · A FULL LINE</text>
-<text x="23" y="90.8" class="s" font-size="3.2">every square of a row or column of THE ZONE tiled → <tspan font-weight="bold">+1 Capability</tspan></text>
-<rect x="20" y="93.5" width="112" height="8.5" rx="1.5" fill="#F7D7A1"/>
-<text x="23" y="97.3" class="m" font-size="3.4" letter-spacing=".3">SHARED PRACTICE · A STACK</text>
-<text x="23" y="100.8" class="s" font-size="3.2">a tile flips to stacked: two of you cover it → <tspan font-weight="bold">+1 Shared Practice</tspan></text>
-<rect x="20" y="103.5" width="112" height="8.5" rx="1.5" fill="#D9D3C4"/>
-<text x="23" y="107.3" class="m" font-size="3.4" letter-spacing=".3">CROSS-TRAINED · A 2ND ROW</text>
-<text x="23" y="110.8" class="s" font-size="3.2">your SPECIMEN covers a 2nd row → <tspan font-weight="bold">+1 Capability</tspan>, the first time</text>
+<defs>
+  <g id="d-one"><rect x="-3" y="-3" width="6" height="6" rx=".6" fill="#D3B1B1" stroke="#2A2620" stroke-width=".4"/><circle r="1.1" fill="#2A2620"/></g>
+  <g id="d-two"><rect x="-3" y="-3" width="6" height="6" rx=".6" fill="#F7D7A1" stroke="#2A2620" stroke-width=".4"/><circle cx="-.7" cy="-.7" r="1.1" fill="#F7D7A1" stroke="#2A2620" stroke-width=".35"/><circle cx=".7" cy=".7" r="1.1" fill="#2A2620"/></g>
+</defs>
+<rect x="20" y="83.5" width="112" height="18.5" rx="1.5" fill="#D3B1B1"/>
+<path d="M20 92.75H132" fill="none" stroke="#2A2620" stroke-width=".25"/>
+<use href="#d-one" transform="translate(25,88) scale(.6667)"/><use href="#d-one" transform="translate(30,88) scale(.6667)"/>
+<text x="48" y="87.3" class="m" font-size="3.4" letter-spacing=".3">CAPABILITY +1 · CROSS-TRAINED</text>
+<text x="48" y="90.8" class="s" font-size="3.2">your SPECIMEN covers a 2nd column, the first time</text>
+<use href="#d-one" transform="translate(25,97.5) scale(.6667)"/><use href="#d-one" transform="translate(29.6,97.5) scale(.6667)"/><use href="#d-one" transform="translate(34.2,97.5) scale(.6667)"/><use href="#d-one" transform="translate(38.8,97.5) scale(.6667)"/><use href="#d-one" transform="translate(43.4,97.5) scale(.6667)"/>
+<text x="48" y="97.3" class="m" font-size="3.4" letter-spacing=".3">CAPABILITY +1 · A FULL LINE</text>
+<text x="48" y="100.8" class="s" font-size="3.2">every square of a row or column of THE ZONE tiled</text>
+<rect x="20" y="103.5" width="112" height="8.5" rx="1.5" fill="#F7D7A1"/>
+<use href="#d-two" transform="translate(25,107.75) scale(.6667)"/><use href="#d-two" transform="translate(30,107.75) scale(.6667)"/>
+<text x="48" y="107.3" class="m" font-size="3.4" letter-spacing=".3">SHARED PRACTICE +1 · TWO FLIPS</text>
+<text x="48" y="110.8" class="s" font-size="3.2">every 2nd tile that flips to stacked</text>
 <text x="20" y="117" class="m q" font-size="2.5">BOURDIEU 1986 · VYGOTSKY 1978 · MARX 1846</text>
 </g>
 
